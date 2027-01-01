@@ -9,7 +9,7 @@ Analysis of supermarket sales from three branches (Cairo, Giza, Alexandria) betw
 - Sales peaked at 7 PM and 1 PM.
 - January was the best month.
 
-[Heatmap](images/heatmap_branch_product.png)
+![Heatmap](images/heatmap_branch_product.png)
 
 ## Tools
 Python, pandas, matplotlib, seaborn
